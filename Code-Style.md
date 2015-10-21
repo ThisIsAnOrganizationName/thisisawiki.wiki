@@ -1,1 +1,68 @@
-FE part incentive by [ElemeFE/style-guide](https://github.com/ElemeFE/style-guide)
+# FE part
+incentive by [ElemeFE/style-guide](https://github.com/ElemeFE/style-guide)
+
+### 编辑器配置
+* 4 个空格缩进
+* UTF-8 编码格式
+
+## HTML
+### 统一写法
+* 所有标签和属性单词**小写**
+* 属性值使用**双引号**进行包裹
+
+### 可省略
+* 在没有特殊需求的情况下**不省略**可选的结束标签
+```html
+<!-- 除了以下情况 -->
+<ul>
+  <li>1
+  <li>2
+</ul>
+```
+* 不省略可选的自结束标签末尾斜杠
+* 自结束标签包含属性时在结束的斜杆前面应加**空格**
+```html
+<input type="text" />
+```
+* 所有 ```<a>``` 必须有 ```href``` 属性，如果**为空**时可以置为 ```href="JavaScript:"```
+
+### 声明相关
+* 使用 ```<!DOCTYPE html>``` 作为**唯一**的 DTD
+* 使用 ```<meta charset="UTF-8" />``` 指定文件编码格式
+* 所有页面必须有 ```<title>``` 标签，并尽可能地在不同页面使用不同的标题
+
+### 结构相关
+* 简化 HTML 结构，减少元素嵌套层数
+* 严格遵守标签嵌套规则，禁止让标签出现在不正确的地方
+```html
+<!-- 禁止 -->
+<dl>
+  <dt>...</dt>
+  <ul>
+    <li>...</li>
+  </ul>
+</dl>
+
+<!-- 允许 -->
+<dl>
+  <dt>...</dt>
+  <dd>
+    <ul>
+      <li>...</li>
+    </ul>
+  </dd>
+</dl>
+```
+
+### 其他
+* 给图片添加 ```alt``` 属性
+* 给无文字超连接添加 ```title``` 属性
+* 给可视听的替换型元素内添加描述
+```html
+<audio>这是一个 audio 标签</audio>
+```
+
+## CSS
+
+
+## 
