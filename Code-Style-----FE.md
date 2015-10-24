@@ -14,8 +14,8 @@ incentive by [ElemeFE/style-guide](https://github.com/ElemeFE/style-guide)
 ```html
 <!-- 除了以下情况 -->
 <ul>
-  <li>1
-  <li>2
+    <li>1
+    <li>2
 </ul>
 ```
 * 不省略可选的自结束标签末尾斜杠
@@ -36,20 +36,20 @@ incentive by [ElemeFE/style-guide](https://github.com/ElemeFE/style-guide)
 ```html
 <!-- 禁止 -->
 <dl>
-  <dt>...</dt>
-  <ul>
-    <li>...</li>
-  </ul>
+    <dt>...</dt>
+    <ul>
+        <li>...</li>
+    </ul>
 </dl>
 
 <!-- 允许 -->
 <dl>
-  <dt>...</dt>
-  <dd>
-    <ul>
-      <li>...</li>
-    </ul>
-  </dd>
+    <dt>...</dt>
+    <dd>
+        <ul>
+            <li>...</li>
+        </ul>
+    </dd>
 </dl>
 ```
 
@@ -62,6 +62,47 @@ incentive by [ElemeFE/style-guide](https://github.com/ElemeFE/style-guide)
 ```
 
 ## CSS
+### 代码格式
+* 左大括号与选择器之间留空，冒号后面留空，注释内外前后留空
+```css
+/* 注意前后空格 */
+div { /* 注意前后空格 */ }
+span {
+    color: red; /* 注意前后空格 */
+}
+```
+* 在只有一条样式时应当选择器写到同一行
+```css
+div { color: red; }
+```
+* 一个选择器中有多个样式声明时每条写一行
+* 左大括号紧跟选择器，右大括号另起一行
+* 多个选择器使用逗号隔开时写在不同的行，左大括号不要另起一行
+```css
+div,
+p,
+span {
+    color: red;
+    font-size: 12px;
+}
+```
+* 每条样式声明后面都要加上分号
+* 所有最外层引号使用双引号
+* 用逗号分隔的多个样式值写成多行
+```css
+.block {
+    box-shadow: 0 0 0 rgba(#000, 0.1),
+                1px 1px 0 rgba(#000, 0.2),
+                2px 2px 0 rgba(#000, 0.3),
+                3px 3px 0 rgba(#000, 0.4),
+                4px 4px 0 rgba(#000, 0.5);
+}
+```
+### 注意
+* 避免使用 ID 选择器
+* 禁止使用 ```@import``` 引入 CSS 文件
 
-
-## 
+## 命名与模块化
+* 0 值的单位省略
+* 16 进制颜色值中的字母统一小写
+* 类名中只使用字母(一律小写)、数字以及“-”
