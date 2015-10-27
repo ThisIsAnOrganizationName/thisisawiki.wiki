@@ -106,3 +106,85 @@ span {
 * 0 值的单位省略
 * 16 进制颜色值中的字母统一小写
 * 类名中只使用字母(一律小写)、数字以及“-”
+
+## 模块化命名
+* 类名使用完整英文单词或抽掉空格的英文词组
+* 有且仅当有层级关系时使用“-”连接，比如组件内的元素类名采用组件名“-”子类名的形式：
+```html
+<div class="user">
+    <div class="user-icon"></div>
+    <div class="user-detail"></div>
+</div>
+```
+在 CSS 中定义时应该平行写出来：
+```css
+.user {}
+.user-icon {}
+.user-detail {}
+```
+* 不要求类名的层级结构和 HTML 保持一致：
+```html
+<div class="grid">
+    <div>
+        <div class="grid-caption">
+            <div class="grid-caption-text"></div>
+            <div class="grid-caption-button"></div>
+        </div>
+    </div>
+    <ul class="grid-row">
+        <li class="grid-cell"></li>
+    </ul>
+</div>
+```
+
+* 允许模块穿插使用：
+```html
+<div class="header">
+    <div class="container"> <!-- 穿插一个别的组件 -->
+        <div class="header-logo"></div>
+        <div class="header-nav"></div>
+    </div>
+</div>
+```
+
+* 不建议在高层级中放置低层级元素：
+```html
+<div class="module">
+    <div class="module-caption">
+        <div class="module-caption-content"> <!-- 推荐:低层嵌入高层 -->
+            <div class="module-text"></div> <!-- 不建议:高层嵌如低层 -->
+        </div>
+        <!-- 允许:同级嵌套 -->
+        <div class="module-content">
+            <div class="module-text"></div>
+        </div>
+    </div>
+</div>
+```
+
+* 尽可能地让样式可以用于更多标签，甚至可以任意调整结构：
+```html
+<style>
+.article {}
+.article-main {}
+.article-title {}
+</style>
+<div class="article">
+    <div class="article-main">
+        <div class="article-title">
+            <!-- ... -->
+        </div>
+        <!-- ... -->
+    </div>
+</div>
+<div class="article">
+    <div class="article-title">
+        <!-- ... -->
+    </div>
+    <div class="article-main">
+        <!-- ... -->
+    </div>
+</div>
+```
+
+
