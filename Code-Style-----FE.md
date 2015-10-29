@@ -186,5 +186,22 @@ span {
     </div>
 </div>
 ```
-
-
+* 一个组件可能有多种状态多种样式，可以在组件上添加修饰符来选择所需的样式：
+```html
+<!-- 在词法上推荐使用状态名词或形容词 -->
+<div class="popup success">
+    blah blah blah
+</div>
+<div class="popup warning">
+    blah blah blah
+</div>
+<div class="popup error">
+    blah blah blah
+</div>
+```
+在选择器中使用多类来声明其样式：
+```css
+.popup.success {}
+.popup.warning {}
+.popup.error {}
+```
