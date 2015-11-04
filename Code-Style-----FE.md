@@ -205,3 +205,74 @@ span {
 .popup.warning {}
 .popup.error {}
 ```
+
+## JavaScript  
+### 基本
+* 引号使用单引号
+* 语句以分号结尾
+* 左大括号不要另起一行
+
+### 行的长度和换行
+* 一行代码的长度不大于 80 个字符
+* 当一行长度超过 80 个字符时，需要手动将一行拆成两行，新的一行增加两个层级的缩进
+```JavaScript
+// 示例
+callAFunction(document, element, window, "some string value", true, 123, power,
+        navigator);
+
+// 逗号作为运算符，应在前一行的行尾，以下是不好的写法
+callAFunction(document, element, window, "some string value", true, 123, power
+        ,navigator);
+```
+
+### 空白与空行
+* 在二元和三元运算符的符号与操作数之间添加空格，在非行末的`,` `;` `}`后添加空格，在`{`前添加空格。并在每个逻辑块中间添加空白行：         
+```JavaScript
+var value = 'value';
+var otherValue = value + 4;
+var boole = true;
+
+var test = function(one, two) {
+    // ...
+}
+
+if (boole && arg) {
+    // ...
+} else if(boole) {
+    // ...
+} else if(!boole) {
+    // ...
+}
+```
+
+* 空行的使用包括下面这四种情况：
+```JavaScript 
+// 在方法之间
+var hello = function() {
+    // ...
+}
+
+var world = function() {
+    // ...
+}
+
+// 在方法中的局部变量和第一条语句之间
+var hello = function() {
+    var num = 3;
+
+    if(boole) {
+        // ...
+    };
+};
+
+// 在多行或单行注释之前（如本条）
+
+// 在方法内的逻辑片段之间插入空格，提高可读性
+if(boole) {
+   
+  for(i = 0; l = wl.length; i < l; i++) {
+      // ...
+  };
+};
+```
+
