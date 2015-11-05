@@ -222,7 +222,7 @@ callAFunction(document, element, window, "some string value", true, 123, power,
 
 // 逗号作为运算符，应在前一行的行尾，以下是不好的写法
 callAFunction(document, element, window, "some string value", true, 123, power
-        ,navigator);
+        , navigator);
 ```
 
 ### 空白与空行
