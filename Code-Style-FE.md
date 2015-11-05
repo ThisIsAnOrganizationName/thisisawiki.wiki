@@ -276,3 +276,93 @@ if(boole) {
 };
 ```
 
+### 注释
+* 使用`//`作为注释符，使用`/* */`作为多选注释符。注释符号与注释内容之间留空，注释的位置放在代码之上：
+```JavaScript
+/* 注释 */
+// 注释
+var comment = null;
+```
+
+* 未完成的代码中注释以`// TODO`并加上未完成的内容：
+```JavaScript
+if(true) {
+    var dream = null;
+    // TODO 这是一个未完成的代码
+}
+```
+### 命名
+* 变量的命名使用小写字母开头的驼峰命名法：
+```JavaScript
+var minNum = 0;
+var maxRange = [0, 10];
+```
+
+* 常量的命名使用全大写字母：
+```JavaScript
+var URL = 'github.com';
+```
+
+### 定义
+* 使用字面量
+```JavaScript
+// 不推荐
+var str = new String('string');
+var obj = new Object();
+var arr = new Array();
+
+// 推荐
+var str = 'string';
+var obj = {};
+var arr = [];
+```
+
+* 变量有初始赋值使用单独的`var`：
+```JavaScript
+var MINNUM = 0;
+var MAXNUM = 100;
+var minNum, maxNum;
+```
+* 函数定义使用表达式来定义函数：
+```JavaScript
+// 不推荐
+function hello() {
+    // ...
+};
+
+// 推荐
+var hello = function() {
+    // ...
+};
+```
+
+* 只引用一次的函数使用匿名定义：
+```JavaScript
+// 不推荐
+var hello = function() {
+    // ...
+};
+element.onclick = hello;
+
+// 推荐
+element.onclick = function() {
+    // ...
+};
+```
+
+* 自执行函数建议使用`void`前缀：
+```JavaScript
+void function() {
+    // ...
+}();
+```
+
+### 其他
+* 比较运算符建议使用`=== / !==`
+
+### 禁止事项
+* 禁止使用 `eval`;
+* 禁止使用 `with`;
+* 禁止在块级作用域中使用函数声明语句
+* 禁止使用 8 进制词法
+* 禁止使用 `arguments` 映射
